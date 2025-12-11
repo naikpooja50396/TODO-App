@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO - ITEMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>TODO - ITEMS</h1>
+        
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Add a new task"
+                autocomplete="off"
+            >
+        </div>
+
+        <ul class="tasks-list" id="tasksList">
+            <!-- Tasks will be added here dynamically -->
+        </ul>
+
+        <div class="empty-state" id="emptyState">
+            No tasks yet. Add one above!
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
